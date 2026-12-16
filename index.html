@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Minuit Club · Jeux entre amis</title>
+    <meta name="theme-color" content="#110d25" />
+    <meta
+      name="description"
+      content="Retrouve tes amis dans un salon privé et découvre cinq jeux multijoueurs, dont Hôtel Mystère en 3D."
+    />
+    <link rel="icon" href="/ghost.svg" />
+  </head>
+  <body>
+    <div id="sky" aria-hidden="true"></div>
+    <div id="shell">
+      <header>
+        <div class="brand">
+          <img src="/ghost.svg" width="48" height="48" alt="" /><span>Minuit <b>Club</b></span>
+        </div>
+        <nav>
+          <button id="library" class="link" data-do="library" aria-label="Tous les jeux"></button
+          ><span id="status">Connexion…</span
+          ><button class="icon" id="sound" data-do="sound" aria-label="Son"></button
+          ><button
+            class="icon"
+            id="settings"
+            data-do="settings"
+            title="Paramètres"
+            aria-label="Paramètres"
+          ></button>
+        </nav>
+      </header>
+      <main id="app"></main>
+      <footer><span id="bottom"></span><button class="link" data-do="help" id="help"></button></footer>
+    </div>
+    <section id="game" hidden></section>
+    <dialog id="modal"></dialog>
+    <div id="toast" role="status"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

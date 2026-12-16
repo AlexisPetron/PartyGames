@@ -1,0 +1,35 @@
+{
+  "name": "minuit-club",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18 <27"
+  },
+  "scripts": {
+    "dev": "node server/index.ts",
+    "start": "node server/index.ts --prod",
+    "check": "tsc --noEmit",
+    "build": "npm run check && vite build",
+    "test": "node --test tests/*.test.ts",
+    "test:pages": "node tests/pages.ts",
+    "test:soak": "node tests/soak.ts",
+    "test:browser": "node tests/browser.ts"
+  },
+  "dependencies": {
+    "socket.io": "^4.8.4"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.187.0",
+    "playwright": "^1.66.0",
+    "prettier": "^3.10.3",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4",
+    "@fontsource-variable/nunito": "^5.3.1",
+    "@fontsource/lilita-one": "^5.3.1",
+    "lucide": "^1.93.0",
+    "socket.io-client": "^4.8.4",
+    "three": "^0.187.0"
+  }
+}
