@@ -1,0 +1,226 @@
+#game {
+  position: fixed;
+  inset: 0;
+  background: #130e23;
+  user-select: none;
+  isolation: isolate;
+  overflow: hidden;
+}
+#game canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: crosshair;
+  outline: none;
+}
+#hud {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 50% 46%, transparent 55%, #13092269 100%);
+  text-shadow: 0 2px 6px #160d27;
+}
+#hud button {
+  pointer-events: auto;
+}
+#game .bar,
+#game .belt {
+  position: absolute;
+  left: 2%;
+  right: 2%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+#game .bar {
+  top: 20px;
+  align-items: flex-start;
+}
+#game .belt {
+  bottom: 22px;
+  align-items: end;
+}
+#game .chip,
+#game .controls {
+  background: #161029df;
+  backdrop-filter: blur(6px);
+  border: 1px solid #ffffff3b;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px #10071d48;
+  padding: 12px 18px;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+#game .controls {
+  padding: 6px;
+  gap: 4px;
+}
+#game .controls button {
+  width: 34px;
+  background: none;
+  border: none;
+  height: 34px;
+}
+#game .controls span {
+  margin: 0 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+#game .time {
+  font: 30px var(--font);
+  display: grid;
+  gap: 3px;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  min-width: 132px;
+}
+#game .time small {
+  font:
+    900 12px 'Nunito Variable',
+    sans-serif;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+#game .middle {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+#floorplan {
+  width: min(670px, 89vw, 82vh);
+  padding: 16px;
+  background: #120d24f7;
+  border: 1px solid #554471;
+  border-radius: 20px;
+  box-shadow: 0 12px 40px #12082780;
+  z-index: 2;
+}
+#floorplan svg {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+}
+@media (max-width: 680px) {
+  #mapToggle kbd {
+    display: none;
+  }
+}
+#cross {
+  border-radius: 100%;
+  width: 7px;
+  height: 7px;
+  box-shadow:
+    0 0 0 2px #160d249e,
+    0 0 10px #0006;
+  background: #fff;
+}
+#hint {
+  top: 61% !important;
+}
+#capture {
+  position: absolute;
+  bottom: 15%;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+#game .role {
+  font: 25px var(--font);
+  padding: 10px 17px;
+}
+#game .role span {
+  display: grid;
+  font-size: 23px;
+}
+#game .role small {
+  font:
+    700 13px 'Nunito Variable',
+    sans-serif;
+  color: white;
+}
+#intro {
+  position: absolute;
+  inset: 0;
+  background: #130d26bf;
+  backdrop-filter: blur(9px);
+  display: grid;
+  place-items: center;
+}
+#intro article {
+  display: grid;
+  justify-items: center;
+  max-width: 500px;
+  text-align: center;
+  padding: 35px;
+}
+#intro h2 {
+  font-size: clamp(35px, 6vw, 66px);
+  margin-top: 7px;
+}
+#intro p {
+  font-size: 18px;
+  color: white;
+}
+#intro .type {
+  margin-top: 22px;
+}
+#intro .cta {
+  margin-top: 16px;
+}
+#spectate {
+  top: auto !important;
+  bottom: 12%;
+  white-space: nowrap;
+}
+#flash {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+kbd {
+  font:
+    900 13px 'Nunito Variable',
+    sans-serif;
+  padding: 3px 7px;
+  border-radius: 6px;
+  border: 1px solid #ffffff55;
+  background: #43345e;
+}
+@media (max-width: 730px) {
+  #game .time {
+    min-width: 80px;
+    font-size: 21px;
+  }
+  #game .time small,
+  #game .controls span,
+  #game .role small,
+  #game .bar > .chip:first-child svg {
+    display: none;
+  }
+  #game .chip {
+    font-size: 12px;
+    padding: 8px;
+  }
+  #game .controls {
+    padding: 0;
+  }
+  #game .controls button {
+    width: 27px;
+  }
+  #game .role span {
+    font-size: 18px;
+  }
+  #game .role {
+    padding: 8px;
+  }
+  #game .belt {
+    flex-wrap: wrap;
+  }
+}
